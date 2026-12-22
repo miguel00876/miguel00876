@@ -2,7 +2,7 @@
 
 ## Hola, soy Miguel
 
-Estudio Ingeniería Informática en la Universidad de Almería, en la mención de Tecnologías de la Información. Me interesa montar sistemas, entender por qué fallan y conseguir que vuelvan a funcionar.
+Estudio Ingeniería Informática en la Universidad de Almería, en la mención de Tecnologías de la Información. Soy curioso y me gusta probar de todo, así que todavía estoy descubriendo en qué quiero especializarme. De momento me llaman la atención los sistemas, las redes, la ciberseguridad y la inteligencia artificial. Aquí iré subiendo los proyectos que vaya haciendo.
 
 ## Proyectos
 
